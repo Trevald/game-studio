@@ -52,3 +52,7 @@ Approval and in-place delivery are recorded on main. Packet bytes are frozen and
 ## 2026-12-14 — Glass operator study
 
 [Compare A1 and A3](explorations/glass-operators/README.md). Benji prefers A1 and requested transparent operators resting beside plastic numbers. A3 awaits review for physical consistency and ease of spotting movable pieces.
+
+## 2026-12-14 — Material studies
+
+On main, building on 16a4cf7, [four draft treatments](explorations/material-studies/README.md) compare glass and solid pieces at 320px. Next, review whether polished glass or the deeper Playful 3D edge better communicates pickup. No selection or handover change yet.
