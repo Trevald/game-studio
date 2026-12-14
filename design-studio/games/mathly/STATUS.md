@@ -56,3 +56,7 @@ Approval and in-place delivery are recorded on main. Packet bytes are frozen and
 ## 2026-12-14 — Material studies
 
 On main, building on 16a4cf7, [four draft treatments](explorations/material-studies/README.md) compare glass and solid pieces at 320px. Next, review whether polished glass or the deeper Playful 3D edge better communicates pickup. No selection or handover change yet.
+
+## 2026-12-14 — Return to A3
+
+On main after 2a6c4d8, Benji chose A3 over the four material studies and requested quieter glass borders. [Compare the draft](explorations/soft-glass/index.html). Rim highlights are roughly half as opaque and the lower edge is darker. Mouse dragging across rows verified. Next, review whether the softer edge still makes the tiles look movable on a phone. Handover unchanged.
