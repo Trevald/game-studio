@@ -32,3 +32,7 @@ Claude Code reads H-001-v1 and the external approval record, reports a short pla
 ## Session checkpoint
 
 Approval and in-place delivery are recorded on main. Packet bytes are frozen and unchanged. Only records and an implementation-design pointer changed in this session; no game code was edited and no Claude session was launched. Runtime assets, source art and verification references are available in the packet.
+
+## 2026-12-14 — Native dice values
+
+[ADR-007](decisions/ADR-007-starting-values.md) records the current iOS ranges and six-versus-twelve proposal. No cap approved. Next compare solver yield and puzzle variety before changing content. Direct publication on main.
