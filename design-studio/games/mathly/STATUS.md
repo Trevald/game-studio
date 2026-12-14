@@ -40,3 +40,7 @@ Approval and in-place delivery are recorded on main. Packet bytes are frozen and
 ## 2026-12-14 — Six-sided direction selected
 
 [ADR-008](decisions/ADR-008-six-dice.md) supersedes the earlier open cap proposal. Aim for 1–6 across modes. Twelve is an Expert-only contingency. Solver supply and the dice visual study are recorded on main. Next review representative Expert boards and generator yield. No app changes.
+
+## 2026-12-14 — Numbered dice and operator colours
+
+[ADR-009](decisions/ADR-009-numbered-dice.md) records numerals throughout and separate arithmetic operator colours. Two Practice studies and a selection close-up saved on main. Next review symbol versus tile colour with Benji. App and handovers unchanged.
