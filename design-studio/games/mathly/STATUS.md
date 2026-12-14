@@ -44,3 +44,7 @@ Approval and in-place delivery are recorded on main. Packet bytes are frozen and
 ## 2026-12-14 — Numbered dice and operator colours
 
 [ADR-009](decisions/ADR-009-numbered-dice.md) records numerals throughout and separate arithmetic operator colours. Two Practice studies and a selection close-up saved on main. Next review symbol versus tile colour with Benji. App and handovers unchanged.
+
+## 2026-12-14 — Operator drag cues
+
+[Operator card study](explorations/operator-grip/README.md) compares raised jade faces with coloured rims. A1 recommended pending owner review. Published directly on main. Next check whether players spot the drag gesture without a prompt.
