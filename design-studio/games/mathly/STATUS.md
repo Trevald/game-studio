@@ -48,3 +48,7 @@ Approval and in-place delivery are recorded on main. Packet bytes are frozen and
 ## 2026-12-14 — Operator drag cues
 
 [Operator card study](explorations/operator-grip/README.md) compares raised jade faces with coloured rims. A1 recommended pending owner review. Published directly on main. Next check whether players spot the drag gesture without a prompt.
+
+## 2026-12-14 — Glass operator study
+
+[Compare A1 and A3](explorations/glass-operators/README.md). Benji prefers A1 and requested transparent operators resting beside plastic numbers. A3 awaits review for physical consistency and ease of spotting movable pieces.
