@@ -49,3 +49,8 @@ The owner has requested a more exciting presentation and suggested the card/casi
 ## H-001-v1 approved — 2026-10-21
 
 Benji approved candidate `5b019c0ff7daab13de703567b237913fd25c6e5e`, scope MATHLY-VIS-001–005 and MATHLY-R-006–009. [External approval record](handovers/APPROVAL-H-001-v1.md) supersedes candidate/pending statements above. Claude reads the frozen packet in place; no copy or PR required. Implementation acceptance remains pending.
+
+
+## Native tiles and starting values · 2026-12-14
+
+[ADR-010](decisions/ADR-010-soft-glass.md) selects A3 soft-edge glass operators and ivory numeral tiles. All five starting numbers are integers from 1 to 6 inclusive, repeats allowed, across Journey, Daily and Practice including Expert. Targets and intermediate results can exceed six. The [tile packet](handovers/H-003-v1/HANDOVER.md) excludes rule implementation and drag behavior.

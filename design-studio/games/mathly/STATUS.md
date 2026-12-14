@@ -60,3 +60,8 @@ On main, building on 16a4cf7, [four draft treatments](explorations/material-stud
 ## 2026-12-14 — Return to A3
 
 On main after 2a6c4d8, Benji chose A3 over the four material studies and requested quieter glass borders. [Compare the draft](explorations/soft-glass/index.html). Rim highlights are roughly half as opaque and the lower edge is darker. Mouse dragging across rows verified. Next, review whether the softer edge still makes the tiles look movable on a phone. Handover unchanged.
+
+
+## 2026-12-14 — A3 selected · H-003-v1 in review
+
+On main following 3dc9220, Benji selected softer A3 and confirmed six as the starting maximum in [ADR-010](decisions/ADR-010-soft-glass.md). [H-003-v1](handovers/H-003-v1/HANDOVER.md) covers MATHLY-TILE-001–003 only. Native source inspected at 338ba00. Drag and drop excluded. Rule implementation and content migration remain separate. Next obtain exact packet approval before native delivery.
